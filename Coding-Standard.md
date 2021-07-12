@@ -8,7 +8,9 @@ Example:
 * football_team<br/>
 * customer_address
 <br/>
-for Boolean type variable start with “is/has/have” (if it’s not necessary then you can use general naming convention).<br/><br/>
+for Boolean type variable start with “is/has/have” (if it’s not necessary then you can use general naming convention).
+<br/>
+<br/>
 Examples
 * is_male = True<br/>
 ### Constants Name:
