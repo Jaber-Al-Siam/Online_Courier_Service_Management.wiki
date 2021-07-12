@@ -4,18 +4,19 @@
 
 ### Variable Name:
 
-Variable name should in lower case. For multiple word variable the should in **“lower_case_with_underscores”**.
-<br/>
-<br/>
+The variable name should be in lower case. For multiple word variables, the name should be in **lower case with underscores**.
+
 Example: 
 * football_team<br/>
 * customer_address<br/>
+* company_name<br/>
 
-For Boolean type variable, start with “is/has/have”. If it’s not necessary then you can use a general naming convention.
-<br/>
-<br/>
+For Boolean type variable, start with “is/has/have.” If it’s not necessary, then you can use a general naming convention.
+
 Example:
 * is_male = True<br/>
+* is_prime = False<br/>
+* if_valid = True<br/>
 
 ### Constants Name:
 Constants are usually defined on a module level and written in all capital letters with underscores separating words.
@@ -24,9 +25,10 @@ Constants are usually defined on a module level and written in all capital lette
 Example: 
 * MAX_SIZE<br/>
 * TOTAL_STUDENT<br/>
+* MOD_VALUE<br/>
 
 ### Method Name:
-Method name should be written in lower case letters. For multiple word variables, the name should be in **“lower_case_with_underscores”**.
+Method name should be written in lower case letters. For multiple word variables, the name should be in **lower case with underscores**.
 <br/>
 <br/>
 Example:
