@@ -9,7 +9,7 @@ Example:
 * customer_address
 <br/>
 <br/>For Boolean type variable, start with is/has/have. If it’s not necessary then you can use general naming convention.<br/><br/>
-Example: 
+Example: <br/>
 * is_male = True<br/>
 ### Constants Name:
 Constants are usually defined on a module level and written in all capital letters with underscores separating words.
