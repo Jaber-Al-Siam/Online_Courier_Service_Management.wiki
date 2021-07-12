@@ -29,8 +29,9 @@ Example:
 Method name should be written in lower case letters. For multiple word variables, the name should be in **“lower_case_with_underscores”**.
 <br/>
 <br/>
-Example: 
+Example:
+<br/> 
 def function_name():
 <br/>
- ….print("Hello World")
+...print("Hello World")
 <br/>
