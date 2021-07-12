@@ -1,6 +1,7 @@
 # Coding Standards: (Python)
 ## Naming Conventions:
-### Variable Name: **Variable name should in lower case. For multiple word variable the should in “lower_case_with_underscores”**.
+### Variable Name:
+**Variable name should in lower case. For multiple word variable the should in “lower_case_with_underscores”**.
 <br/>
 <br/>
 Example: 
@@ -13,8 +14,10 @@ Example:
 <br/>
 Examples
 * is_male = True
-
-### Constants Name: **Constants are usually defined on a module level and written in all capital letters with underscores separating words**.
+<br/>
+<br/>
+### Constants Name:
+**Constants are usually defined on a module level and written in all capital letters with underscores separating words**.
 <br/>
 <br/>
 Examples
@@ -22,7 +25,8 @@ Examples
 * TOTAL_STUDENT
 <br/>
 <br/>
-### Method Name: **Method name should be written in lower case letter. For multiple word variable the should in “lower_case_with_underscores”**.
+### Method Name:
+**Method name should be written in lower case letter. For multiple word variable the should in “lower_case_with_underscores”**.
 <br/>
 <br/>
 Example: 
