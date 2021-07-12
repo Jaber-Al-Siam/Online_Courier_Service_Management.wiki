@@ -1,5 +1,7 @@
 # Coding Standards: (Python)
+
 ## Naming Conventions:
+
 ### Variable Name:
 
 The variable name should be in lower case. For multiple word variables, the name should be in **lower case with underscores**.
@@ -18,8 +20,7 @@ Example:
 
 ### Constants Name:
 Constants are usually defined on a module level and written in all capital letters with underscores separating words.
-<br/>
-<br/>
+
 Example: 
 * MAX_SIZE<br/>
 * TOTAL_STUDENT<br/>
@@ -27,44 +28,38 @@ Example:
 
 ### Method Name:
 Method name should be written in lower case letters. For multiple word variables, the name should be in **lower case with underscores**.
-<br/>
-<br/>
+
 Example:
-<br/> 
+
 def function_name():
-<br/>
 ....print("Hello World")
-<br/>
 
 ### Package and Module Names:
-Package or module name should be written in lower case letter and short. For multiple word variable the name should be in **“lower_case_with_underscores”**.
-<br/>
-<br/>
+Package or module name should be written in lower case letters and short. For multiple word variables, the name should be in **“lower_case_with_underscores”**.
+
 Example:
 * module_name
 * 
 
 ### Class Name:
-Class names should be written in **Pascal Casing** convention.
-<br/>
-<br/>
+Class names should be written in the **Pascal Casing** convention.
+
 Example:
 * class ClassName:<br/>
+* class Main
+* class Customer
 
 ### Exception Names:
 Because all the exceptions should be classes, the class naming convention applies here. However, you should use the suffix “Error” while writing exception names if the exception actually is an error.
-<br/>
-<br/>
+
 Example:
 * AssertionError
-* 
+* NullPointerError
+* TransactionError
 
 ### Indentation:
 Use 4 spaces per indentation level.
-<br/>
-<br/>
+
 Example:
 if (first_condition and second_condition):
-<br/>
 ....executing_statement ()
-<br/>
