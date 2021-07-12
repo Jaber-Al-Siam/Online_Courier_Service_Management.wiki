@@ -17,7 +17,7 @@
 * Come up with at least 1/2 documentation tools.
 
 
-|           Action          |     Allocated team member(s)    |  deadline  |
+|           Action          |     Allocated members           |  Deadline  |
 |:-------------------------:|:-------------------------------:|:----------:|
-| Research Coding Standards | JAS, AIA                        | 09/08/2020 |
-| Documentation Tool        | JAS                             | 09/08/2020 |
+| Research Coding Standards | JAS, AIA                        | 12/07/2021 |
+| Documentation Tool        | JAS                             | 12/07/2021 |
