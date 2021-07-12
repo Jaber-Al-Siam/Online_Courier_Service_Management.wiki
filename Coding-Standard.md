@@ -1,11 +1,14 @@
 # Coding Standards: (Python)
 ## Naming Conventions:
 ### Variable Name:
-**Variable name should in lower case. For multiple word variable the should in “lower_case_with_underscores”**.<br/><br/>
+Variable name should in lower case. For multiple word variable the should in **“lower_case_with_underscores”**.<br/><br/>
 Example: 
 * football_team<br/>
-* customer_address<br/>
-**for Boolean type variable start with “is/has/have”. (if it’s not necessary then you can use general naming convention)**.<br/><br/>
+* customer_address *<br/>
+<br/>
+for Boolean type variable start with “is/has/have”. (if it’s not necessary then you can use general naming convention).
+<br/>
+<br/>
 Examples
 * is_male = True<br/>
 ### Constants Name:
@@ -14,7 +17,7 @@ Examples
 * MAX_SIZE<br/>
 * TOTAL_STUDENT<br/>
 ### Method Name:
-**Method name should be written in lower case letter. For multiple word variable the should in “lower_case_with_underscores”**.
+Method name should be written in lower case letter. For multiple word variable the should in **“lower_case_with_underscores”**.
 <br/>
 <br/>
 Example: 
