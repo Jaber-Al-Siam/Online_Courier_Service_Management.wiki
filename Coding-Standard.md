@@ -1,23 +1,23 @@
 # Coding Standards: (Python)
-### Naming Conventions:
+## Naming Conventions:
 
 ### Variable Name:
-Variable name should in lower case. For multiple word variable the should in **“lower_case_with_underscores”**. 
+#### Variable name should in lower case. For multiple word variable the should in **“lower_case_with_underscores”**. 
 ##### Example: 
 football_team<br/>
 my_name<br/>
-for Boolean type variable start with “is/has/have”. (if it’s not necessary then you can use general naming convention).<br/>
-Examples
+#### for Boolean type variable start with “is/has/have”. (if it’s not necessary then you can use general naming convention).<br/>
+##### Examples
 is_male = True
 
 ### Constants Name:
-Constants are usually defined on a module level and written in all capital letters with underscores separating words. <br/>
-#### Examples
+#### Constants are usually defined on a module level and written in all capital letters with underscores separating words. <br/>
+##### Examples
 MAX_SIZE<br/>
 TOTAL <br/>
 
 ### Method Name:
-Method name should be written in lower case letter. For multiple word variable the should in **“lower_case_with_underscores”**.  <br/>
-#### Example: 
+#### Method name should be written in lower case letter. For multiple word variable the should in **“lower_case_with_underscores”**.  <br/>
+##### Example: 
 def function_name():<br/>
  ….print("Hello World")<br/>
