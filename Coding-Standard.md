@@ -8,7 +8,7 @@ Example:
 * football_team<br/>
 * customer_address<br/>
 <br/>
-for Boolean type variable start with “is/has/have” (if it’s not necessary then you can use general naming convention).
+for Boolean type variable start with "is/has/have" (if it’s not necessary then you can use general naming convention).
 <br/>
 <br/>
 Example: 
