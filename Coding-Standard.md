@@ -1,6 +1,6 @@
 # Coding Standards: (Python)
 
-## Naming Conventions:
+## Naming Conventions
 
 ### Variable Name:
 
