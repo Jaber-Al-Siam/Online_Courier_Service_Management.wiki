@@ -1,7 +1,9 @@
 # Coding Standards: (Python)
 ## Naming Conventions:
 ### Variable Name:
-Variable name should in lower case. For multiple word variable the should in **“lower_case_with_underscores”**.<br/><br/>
+Variable name should in lower case. For multiple word variable the should in **“lower_case_with_underscores”**.
+<br/>
+<br/>
 Example: 
 * football_team<br/>
 * customer_address
