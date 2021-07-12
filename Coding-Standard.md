@@ -7,7 +7,7 @@ Variable name should in lower case. For multiple word variable the should in **�
 Example: 
 * football_team<br/>
 * customer_address<br/><br/>
-For Boolean type variable, start with is/has/have. If it’s not necessary then you can use general naming convention.<br/><br/>
+<br/>For Boolean type variable, start with is/has/have. If it’s not necessary then you can use general naming convention.<br/><br/>
 Example: 
 * is_male = True<br/>
 ### Constants Name:
