@@ -2,7 +2,7 @@
 ## Naming Conventions:
 
 ### Variable Name:
-**Variable name should in lower case. For multiple word variable the should in “lower_case_with_underscores”**. 
+**Variable name should in lower case. For multiple word variable the should in “lower_case_with_underscores”**.<br/> 
 Example: 
 * football_team<br/>
 * customer_address<br/>
