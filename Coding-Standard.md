@@ -32,14 +32,16 @@ Method name should be written in lower case letters. For multiple word variables
 Example:
 
 def function_name():
+
 ....print("Hello World")
 
 ### Package and Module Names:
-Package or module name should be written in lower case letters and short. For multiple word variables, the name should be in **“lower_case_with_underscores”**.
+Package or module name should be written in lower case letters and short. For multiple word variables, the name should be in **lower case with underscores**.
 
 Example:
 * module_name
-* 
+* mobile_name
+* component_list
 
 ### Class Name:
 Class names should be written in the **Pascal Casing** convention.
@@ -61,5 +63,7 @@ Example:
 Use 4 spaces per indentation level.
 
 Example:
+
 if (first_condition and second_condition):
+
 ....executing_statement ()
