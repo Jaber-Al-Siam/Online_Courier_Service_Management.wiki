@@ -2,7 +2,7 @@
 
 **Location: Google Meet**
 
-**Attendees:** Jaber Al Siam (JAS), Asif Iqbal Ahmed (AIA), Musa Ar Salan (MAS), Tasfia Tabassum (TTM)
+**Attendees:** Jaber Al Siam (JS), Asif Iqbal Ahmed (MA), Musa Ar Salan (MS), Tasfia Tabassum (TT)
 
 **Start Time: 8.00 PM**
 
@@ -16,7 +16,7 @@
 * Research about at least 1/2 coding standards. 
 * Come up with at least 1/2 documentation tools.
 
-|           Action          |         Allocated members       |   Deadline   |
-|:-------------------------:|:-------------------------------:|:------------:|
-| Research Coding Standards | JAS, AIA                        | 12-July-2021 |
-| Documentation Tool        | JAS                             | 12-July-2021 |
+| Action                         | Allocated members | Deadline     |
+|:------------------------------:|:-----------------:|:------------:|
+| Research on Coding Standards   | JS, MA            | 12-July-2021 |
+| Research on Documentation Tool | JS, MA            | 12-July-2021 |
