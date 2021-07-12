@@ -7,24 +7,24 @@
 The variable name should be in lower case. For multiple word variables, the name should be in **lower case with underscores**.
 
 Example: 
-* football_team<br/>
-* customer_address<br/>
-* company_name<br/>
+* football_team
+* customer_address
+* company_name
 
-For Boolean type variable, start with “is/has/have.” If it’s not necessary, then you can use a general naming convention.
+For Boolean type variable, the name should start with “is/has/have.” If it’s not necessary, then a general naming convention can be used.
 
 Example:
-* is_male = True<br/>
-* is_prime = False<br/>
-* if_valid = True<br/>
+* is_male = True
+* is_prime = False
+* if_valid = True
 
 ### Constants Name:
 Constants are usually defined on a module level and written in all capital letters with underscores separating words.
 
 Example: 
-* MAX_SIZE<br/>
-* TOTAL_STUDENT<br/>
-* MOD_VALUE<br/>
+* MAX_SIZE
+* TOTAL_STUDENT
+* MOD_VALUE
 
 ### Method Name:
 Method name should be written in lower case letters. For multiple word variables, the name should be in **lower case with underscores**.
@@ -47,7 +47,7 @@ Example:
 Class names should be written in the **Pascal Casing** convention.
 
 Example:
-* class ClassName:<br/>
+* class ClassName
 * class Main
 * class Customer
 
