@@ -1,18 +1,14 @@
-**Date: ** 02-July-2021**
+**Date: 02-July-2021**
+
 **Location: Google Meet**
-**Project Updates/Reminders**
 
-**=======================================================================**
-
+# Information Updates/Reminders
 * The next 6-8 weeks, we are going to work on a courier management project.
 * Everyone should be able to use GitHub, GitHub wiki’s, Trello, Slack
 * We need to open a repository
 
-**Decision Needed**
-
-**========================================================================**
-
-* in which programming language will we work on our project that had been decided at our last meeting.
+# Decision Needed
+* In which programming language will we work on our project that had been decided at our last meeting.
 * most of our conversations about our ongoing project happened on the slack platform, which is a great platform for any project members for communications with each other
 and helps always being updated with the project work<br/><br/>.
 **General Items**<br/>
@@ -32,6 +28,6 @@ create a repo in Github and invite the rest of the team members by using a usern
 * Assign one/two team members to check coding standards. They
 should come up with at least 2 coding standards.
 * Also assign one/two team members to check documentation tool(s).
-They should come up with at least 1/2 tools (with summary of
+They should come up with at least 1/2 tools (with a summary of
 the usage, advantages, and disadvantages) for source code level
 documentation.
