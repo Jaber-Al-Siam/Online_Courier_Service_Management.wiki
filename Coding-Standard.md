@@ -11,7 +11,7 @@ Example:
 * football_team<br/>
 * customer_address<br/>
 
-For Boolean type variable, start with is/has/have. If it’s not necessary then you can use a general naming convention.
+For Boolean type variable, start with “is/has/have”. If it’s not necessary then you can use a general naming convention.
 <br/>
 <br/>
 Example:
@@ -28,8 +28,9 @@ Example:
 ### Method Name:
 Method name should be written in lower case letters. For multiple word variables, the name should be in **“lower_case_with_underscores”**.
 <br/>
-Example: 
-**def function_name():
 <br/>
- ….print("Hello World")**
+Example: 
+def function_name():
+<br/>
+ ….print("Hello World")
 <br/>
