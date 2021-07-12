@@ -1,7 +1,5 @@
 # Coding Standards: (Python)
-
 ## Naming Conventions:
-
 ### Variable Name:
 
 The variable name should be in lower case. For multiple word variables, the name should be in **lower case with underscores**.
