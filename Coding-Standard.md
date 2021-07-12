@@ -4,17 +4,17 @@
 ### Variable Name:
 #### Variable name should in lower case. For multiple word variable the should in **“lower_case_with_underscores”**. 
 ##### Example: 
-football_team<br/>
-my_name<br/>
+* football_team<br/>
+* customer_ID<br/>
 #### for Boolean type variable start with “is/has/have”. (if it’s not necessary then you can use general naming convention).<br/>
 ##### Examples
-is_male = True
+* is_male = True
 
 ### Constants Name:
 #### Constants are usually defined on a module level and written in all capital letters with underscores separating words. <br/>
 ##### Examples
-MAX_SIZE<br/>
-TOTAL <br/>
+* MAX_SIZE<br/>
+* TOTAL_STUDENT <br/>
 
 ### Method Name:
 #### Method name should be written in lower case letter. For multiple word variable the should in **“lower_case_with_underscores”**.  <br/>
