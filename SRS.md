@@ -25,13 +25,15 @@ This will promote and web-based application is for people who have symptoms. Thi
 5. Users can share their opinion about the service and also can read others. 
 6. Users can complain if they made any mistakes.
 7. Service providers can also use this application to update their information and services.
+
 <br/>
-<br/>
+
 **The objective of our web application is to:**
 1. Give online delivery service to people.
 2. Save users time as they get products while staying home.
+
 <br/>
-<br/>
+
 **Goals:**
 1. Our goal is to deliver users the authentic product safely and soundly with less time.
 2. We are providing an online service so that users can take instant delivery service to people.
@@ -42,9 +44,10 @@ This will promote and web-based application is for people who have symptoms. Thi
 2. Too many server requests are not controllable for the server. 
 3. Too many users at the same time can cause server traffic.
 4. For any weather issue, it will take a slight delay to reach the product at the destination.
+
 <br/>
 <br/>
-<br/>
+
 # Chapter 2: Overall Description
 In this project, we will build a web-based application that will provide a beneficial e-commerce service. This Courier Management System Project has functionalities that allow someone to send a parcel or consignment from one location to another. They can be booked and paid for online. Senders have the option to have their parcels collected by a courier or drop their parcel off at a nearby location to be picked up later by the courier.
 
@@ -72,9 +75,10 @@ The operating environment for the Courier Service Management System is as listed
 * Users have devices that support internet service.
 * Users have an internet connection.
 * Users are familiar with web browsing and can interact with the website.
+
 <br/>
 <br/>
-<br/>
+
 # Chapter 3: Requirements
 
 ## 3.1 Functional Requirements
@@ -142,22 +146,26 @@ The operating environment for the Courier Service Management System is as listed
    * Standard customers will book a parcel providing receiver information
    * The system will verify all information and parcel category
    * If the information is verified, the system will send a confirmation mail to the customer and the receiver providing the order ID and all the parcel details.
+
 <br/>
-<br/>
+
 ## 3.2 Non Functional Requirements
 **Performance Requirements:**
 1. The system must not accumulate high numbers of users without any fault.
 2. Response to any interaction must take no longer than 3 seconds to appear on the screen.
+
 <br/>
-<br/>
+
 **Security Requirements:**
 1. The system will use a secure database.
 2. Standard users can just read or write information, but they cannot edit or modify existing data.
+
 <br/>
-<br/>
+
 **Error Handling:**
 1. OS must handle expected or non-expected errors in ways that prevent loss in information and long downtime period.
+
 <br/>
-<br/>
+
 **Safety Requirements:**
 1. System use must not cause any harm to human users.
