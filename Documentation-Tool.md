@@ -15,7 +15,6 @@ Sphinx is written in Python and supports Python 3.6+. It builds upon the shoulde
 Install either python3-sphinx using apt-get:
 
     apt-get install python3-sphinx
-***
 
 If it not already present, this will install Python for you.
 
@@ -24,7 +23,6 @@ If it not already present, this will install Python for you.
 Install python-sphinx using yum:
 
     yum install python-sphinx
-***
 
 If it not already present, this will install Python for you.
 
