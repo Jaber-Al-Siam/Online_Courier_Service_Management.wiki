@@ -4,9 +4,9 @@
 
 **Attendees:** Jaber Al Siam (JS), Asif Iqbal Ahmed (MA), Musa Ar Salan (MS), Tasfia Tabassum (TT)
 
-**Start Time: 8.00 PM**
+**Start Time:** 8.00 PM
 
-**End Time: 10.00 PM**
+**End Time:** 10.00 PM
 
 # Decisions
 * Python Programming Language is selected for the project.
