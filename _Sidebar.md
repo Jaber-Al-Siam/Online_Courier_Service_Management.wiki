@@ -1,7 +1,7 @@
 * [Home](https://github.com/Jaber-Al-Siam/Online-Courier-Service-Management/wiki)
 * [Team Members](https://github.com/Jaber-Al-Siam/Online-Courier-Service-Management/wiki/Team-Members)
 * [SRS](https://github.com/Jaber-Al-Siam/Online-Courier-Service-Management/wiki/SRS)
-* [Coding Standard](https://github.com/Jaber-Al-Siam/Online-Courier-Service-Management/wiki/Coding-Standard)
+* [Coding Standard](https://github.com/Jaber-Al-Siam/Online-Courier-Service-Management/wiki/Coding-Standards)
 * [Documentation Tools](https://github.com/Jaber-Al-Siam/Online-Courier-Service-Management/wiki/Documentation-Tool)
 * [Meeting Agenda 1](https://github.com/Jaber-Al-Siam/Online-Courier-Service-Management/wiki/Meeting-Agenda-1)
 * [Meeting Minutes 1](https://github.com/Jaber-Al-Siam/Online-Courier-Service-Management/wiki/Meeting-Minutes-1)
