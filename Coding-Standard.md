@@ -10,7 +10,7 @@ Example:
 * customer_address
 * company_name
 
-For Boolean type variable, the name should start with “is/has/have.” If it’s not necessary, then a general naming convention can be used.
+For Boolean type variable, the name should start with **is/has/have**. If it’s not necessary, then a general naming convention can be used.
 
 Example:
 * is_male = True
@@ -18,7 +18,7 @@ Example:
 * if_valid = True
 
 ### Constants Name:
-Constants are usually defined on a module level and written in all capital letters with underscores separating words.
+Constants are usually defined on a module level and written in **all capital letters with underscores** separating words.
 
 Example: 
 * MAX_SIZE
@@ -51,7 +51,7 @@ Example:
 * class Customer
 
 ### Exception Names:
-Because all the exceptions should be classes, the class naming convention applies here. However, one should use the suffix **“Error”** while writing exception names if the exception is an error.
+Because all the exceptions should be classes, the **class naming convention** applies here. However, one should use the suffix **“Error”** while writing exception names if the exception is an error.
 
 Example:
 * AssertionError
@@ -59,7 +59,7 @@ Example:
 * TransactionError
 
 ### Indentation:
-Use 4 spaces per indentation level.
+Use **4 spaces** per indentation level.
 
 Example:
 
