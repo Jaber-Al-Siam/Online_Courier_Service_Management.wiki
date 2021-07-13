@@ -64,7 +64,9 @@ For more information, refer to the [package overview](https://ports.macports.org
 
 #### Anaconda
 
-> conda install sphinx
+```Python
+conda install sphinx
+```
 
 ### Windows
 
@@ -72,7 +74,9 @@ Sphinx can be installed using Chocolatey or installed manually.
 
 #### Chocolatey
 
-> choco install sphinx
+```Python
+choco install sphinx
+```
 
 You would need to install Chocolatey before running this. For more information, refer to the [chocolatey page](https://community.chocolatey.org/packages/sphinx/).
 
@@ -80,7 +84,9 @@ You would need to install Chocolatey before running this. For more information, 
 
 On Linux or macOS, or Windows, you should open your terminal and run the following command.
 
-> pip install -U sphinx
+```Python
+pip install -U sphinx
+```
 
 After installation, type **sphinx-build --version** on the command prompt. If everything worked fine, you would see the version number for the Sphinx package you just installed.
 
@@ -88,18 +94,24 @@ After installation, type **sphinx-build --version** on the command prompt. If ev
 
 When installing Sphinx using pip, it is highly recommended to use virtual environments, isolating the installed packages from the system packages, thus removing the need to use administrator privileges. To create a virtual environment in the .venv directory, use the following command.
 
-> python -m venv .venv
+```Python
+python -m venv .venv
+```
 
 ### Installation from source
 
 You can install Sphinx directly from a clone of the Git repository. This can be done by cloning the repo and installing it from the local clone on simply installing directly via git.
 
-> git clone https://github.com/sphinx-doc/sphinx
+```Python
+git clone https://github.com/sphinx-doc/sphinx
+cd sphinx
+pip install
+```
 
-> cd sphinx
+or
 
-> pip install
-
-> pip install git+https://github.com/sphinx-doc/sphinx
+```Python
+pip install git+https://github.com/sphinx-doc/sphinx
+```
 
 You can also download a snapshot of the Git repo in either tar.gz or zip format. Once downloaded and extracted, these can be installed with pip as above.
