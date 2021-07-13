@@ -26,9 +26,11 @@ This will promote and web-based application is for people who have symptoms. Thi
 6. Users can complain if they made any mistakes.
 7. Service providers can also use this application to update their information and services.
 
+
 **The objective of our web application is to:**
 1. Give online delivery service to people.
 2. Save users time as they get products while staying home.
+
 
 **Goals:**
 1. Our goal is to deliver users the authentic product safely and soundly with less time.
@@ -40,6 +42,8 @@ This will promote and web-based application is for people who have symptoms. Thi
 2. Too many server requests are not controllable for the server. 
 3. Too many users at the same time can cause server traffic.
 4. For any weather issue, it will take a slight delay to reach the product at the destination.
+
+
 
 # Chapter 2: Overall Description
 In this project, we will build a web-based application that will provide a beneficial e-commerce service. This Courier Management System Project has functionalities that allow someone to send a parcel or consignment from one location to another. They can be booked and paid for online. Senders have the option to have their parcels collected by a courier or drop their parcel off at a nearby location to be picked up later by the courier.
@@ -69,72 +73,76 @@ The operating environment for the Courier Service Management System is as listed
 * Users have an internet connection.
 * Users are familiar with web browsing and can interact with the website.
 
+
+
 # Chapter 3: Requirements
 
 ## 3.1 Functional Requirements
-1. As a user
-   I want to register by creating login credentials and wish to log in with my login credentials.
-   So that system can remember my data and verify me.
+1. As a user<br/>
+   I want to register by creating login credentials and wish to log in with my login credentials.<br/>
+   So that system can remember my data and verify me.<br/>
    **Confirmation**
    * The user has to register to the system by using a unique username and password.
    * The system has to verify the login credentials.
    * If the login credentials do not match, the system will notify the user with an error message and suggest the user correct the username and password.
    * If login credentials match perfectly, the user will get access to the system.
 
-2. As a user
-   I want to recover or reset my system password securely
-   So that I can change or retrieve my password for security reasons or forget the password mistakenly.
+2. As a user<br/>
+   I want to recover or reset my system password securely<br/>
+   So that I can change or retrieve my password for security reasons or forget the password mistakenly.<br/>
    **Confirmation**
    * The system has to recover or reset the password securely successfully.
    * The system has to check whether the new password does not match the previously used password.
    * If the new password matches the previously used password, the system will notify the user with an error message and suggest entering a new password.
 
-3. As a customer
-   I want to be able to book parcels anytime.
-   So that I can send my parcels ideally without any disturbance.
+3. As a customer<br/>
+   I want to be able to book parcels anytime.<br/>
+   So that I can send my parcels ideally without any disturbance.<br/>
    **Confirmation**
    * Customers have to book parcels with correct information.
    * The system has to check whether the given information matches the booking criteria.
    * If the provided information is fulfilled, the system has to confirm the request.
    * If the system ensures the request, the customer will get a confirmation email and confirmation text.
 
-4. As a customer
-   I want to issue a report to the system
-   So that I can notify the system provider if I face any trouble while taking the service.
+4. As a customer<br/>
+   I want to issue a report to the system<br/>
+   So that I can notify the system provider if I face any trouble while taking the service.<br/>
    **Confirmation**
    * The customer has to report the issue with correct information.
    * The system will note down the issue and inform the customer care representative.
 
-5. As a user
-   I want to keep track of my parcel
-   So that I will be able to know in what condition my parcel is.
+5. As a user<br/>
+   I want to keep track of my parcel<br/>
+   So that I will be able to know in what condition my parcel is.<br/>
    **Confirmation**
    * Users have to put the parcel ID in a specific section.
    * The system will verify if there is a parcel of that ID.
    * If the parcel ID is verified, the system will show the status of the parcel.
 
-6. As a user
-   I want a cost calculator for delivering parcels
-   So that I will know the estimated cost of my parcel before placing the order.
+6. As a user<br/>
+   I want a cost calculator for delivering parcels<br/>
+   So that I will know the estimated cost of my parcel before placing the order.<br/>
    **Confirmation**
    * The user has to provide the necessary information about the parcel.
    * The system will ensure that the information.
    * If the information is verified, the system will show the estimated delivery cost of the parcel.
 
-7. As an admin, I want a circular job window
-   So that I can post a job for my company
+7. As an admin<br/>
+   I want a circular job window<br/>
+   So that I can post a job for my company<br/>
    **Confirmation**
    * Admin can post job offers in the job window.
    * A standard user can apply for the job.
    * Admin can view the applied candidate for their job.
 
-8. As an admin
-   I want to send a confirmation mail for a newly booked parcel.
-   So that the customer and the receiver will know that the parcel has been booked successfully
+8. As an admin<br/>
+   I want to send a confirmation mail for a newly booked parcel.<br/>
+   So that the customer and the receiver will know that the parcel has been booked successfully<br/>
    **Confirmation**
    * Standard customers will book a parcel providing receiver information
    * The system will verify all information and parcel category
    * If the information is verified, the system will send a confirmation mail to the customer and the receiver providing the order ID and all the parcel details.
+
 
 ## 3.2 Non Functional Requirements
 **Performance Requirements:**
