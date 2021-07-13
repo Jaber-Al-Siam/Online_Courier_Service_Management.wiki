@@ -359,7 +359,7 @@ This can also be set by passing the -b flag to setup.py:
 python setup.py build_sphinx -b $BUILDER
 ```
 
-Changed in version 1.6: This can now be a comma- or space-separated list of builders
+Changed in version 1.6: This can now be a comma- or space-separated list of builders.
 
 ### warning-is-error
 
@@ -378,5 +378,5 @@ A boolean that ensures index.html will be linked to the root doc. Default is fal
 This can also be set by passing the -i flag to setup.py:
 
 ```Python
-$ python setup.py build_sphinx -i
+python setup.py build_sphinx -i
 ```
