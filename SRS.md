@@ -1,6 +1,5 @@
 # Chapter 1: Introduction
 Courier Management system is a simple solution for courier and cargo tracking business. Courier managers are responsible for scheduling order deliveries, assigning them to couriers, observing operations while couriers are in the field, and suggesting strategic improvements for future planning. Using this system, customers can easily register and place orders by entering some details. Afterward, his/their parcel will be picked up from the pickup point and delivered to the destination. Meanwhile, the customer can check the status of their parcel.
-<br/>
 
 ## 1.1 Purpose
 Create an "Online Courier Service" Web Application that can safely deliver the products to users' homes. At present, the whole world is suffering from a pandemic "Covid-19" virus. As it is spreading rapidly, couriers will also be the best option for people to get products by staying home. Courier services are aware of traffic patterns and which routes are the quickest. This ensures that your delivery will make it to its destination on time. In addition, it offers expedited service and will ensure that your package is delivered on time. Courier services specialize in providing packages. A courier service was developed to provide a faster and more secure alternative to the standard mail service that had been the only delivery service for so long.
