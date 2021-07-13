@@ -63,6 +63,7 @@ Use **4 spaces** per indentation level.
 
 Example:
 
+```Python
 if (first_condition and second_condition):
-
-....executing_statement ()
+    executing_statement ()
+```
