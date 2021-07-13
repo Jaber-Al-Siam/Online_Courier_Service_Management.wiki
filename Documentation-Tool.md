@@ -13,13 +13,17 @@ Sphinx is written in Python and supports Python 3.6+. It builds upon the shoulde
 #### Debian/Ubuntu
 
 Install either python3-sphinx using apt-get:
+
 > apt-get install python3-sphinx
+
 If it not already present, this will install Python for you.
 
 #### RHEL, CentOS
 
 Install python-sphinx using yum:
+
 > yum install python-sphinx
+
 If it not already present, this will install Python for you.
 
 #### Other distributions
@@ -33,15 +37,21 @@ Sphinx can be installed using Homebrew, MacPorts, or as part of a Python distrib
 #### Homebrew
 
 > brew install sphinx-doc
+
 For more information, refer to the [package overview](https://formulae.brew.sh/formula/sphinx-doc).
 
 #### MacPorts
 
 Install either python3x-sphinx using port:
+
 > sudo port install py38-sphinx
+
 To set up the executable paths, use the port select command:
+
 > sudo port select --set python python38
+
 > sudo port select --set sphinx py38-sphinx
+
 For more information, refer to the [package overview](https://ports.macports.org/?search=py38-sphinx&search_by=name).
 
 #### Anaconda
@@ -53,26 +63,35 @@ For more information, refer to the [package overview](https://ports.macports.org
 Sphinx can be installed using Chocolatey or installed manually.
 
 #### Chocolatey
+
 > choco install sphinx
+
 You would need to install Chocolatey before running this. For more information, refer to the [chocolatey page](https://community.chocolatey.org/packages/sphinx/).
 
 ### Installation from PyPI
 
 On Linux or macOS, or Windows, you should open your terminal and run the following command.
+
 > pip install -U sphinx
+
 After installation, type **sphinx-build --version** on the command prompt. If everything worked fine, you would see the version number for the Sphinx package you just installed.
 
 #### Using virtual environments
 
 When installing Sphinx using pip, it is highly recommended to use virtual environments, isolating the installed packages from the system packages, thus removing the need to use administrator privileges. To create a virtual environment in the .venv directory, use the following command.
+
 > python -m venv .venv
 
 ### Installation from source
 
 You can install Sphinx directly from a clone of the Git repository. This can be done by cloning the repo and installing it from the local clone on simply installing directly via git.
+
 > git clone https://github.com/sphinx-doc/sphinx
+
 > cd sphinx
+
 > pip install
 
 > pip install git+https://github.com/sphinx-doc/sphinx
+
 You can also download a snapshot of the Git repo in either tar.gz or zip format. Once downloaded and extracted, these can be installed with pip as above.
