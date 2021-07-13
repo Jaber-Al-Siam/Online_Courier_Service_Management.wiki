@@ -14,7 +14,7 @@ Sphinx is written in Python and supports Python 3.6+. It builds upon the shoulde
 
 Install either python3-sphinx using apt-get:
 
-```
+```Python
 apt-get install python3-sphinx
 ```
 
@@ -24,8 +24,9 @@ If it not already present, this will install Python for you.
 
 Install python-sphinx using yum:
 
-    yum install python-sphinx
-
+```Python
+yum install python-sphinx
+```
 If it not already present, this will install Python for you.
 
 #### Other distributions
@@ -38,7 +39,9 @@ Sphinx can be installed using Homebrew, MacPorts, or as part of a Python distrib
 
 #### Homebrew
 
-> brew install sphinx-doc
+```Python
+brew install sphinx-doc
+```
 
 For more information, refer to the [package overview](https://formulae.brew.sh/formula/sphinx-doc).
 
@@ -46,13 +49,16 @@ For more information, refer to the [package overview](https://formulae.brew.sh/f
 
 Install either python3x-sphinx using port:
 
-> sudo port install py38-sphinx
+```Python
+sudo port install py38-sphinx
+```
 
 To set up the executable paths, use the port select command:
 
-> sudo port select --set python python38
-
-> sudo port select --set sphinx py38-sphinx
+```Python
+sudo port select --set python python38
+sudo port select --set sphinx py38-sphinx
+```
 
 For more information, refer to the [package overview](https://ports.macports.org/?search=py38-sphinx&search_by=name).
 
