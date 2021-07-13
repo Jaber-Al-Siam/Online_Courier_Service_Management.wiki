@@ -4,14 +4,10 @@ Courier Management system is a simple solution for courier and cargo tracking bu
 ## 1.1 Purpose
 Create an "Online Courier Service" Web Application that can safely deliver the products to users' homes. At present, the whole world is suffering from a pandemic "Covid-19" virus. As it is spreading rapidly, couriers will also be the best option for people to get products by staying home. Courier services are aware of traffic patterns and which routes are the quickest. This ensures that your delivery will make it to its destination on time. In addition, it offers expedited service and will ensure that your package is delivered on time. Courier services specialize in providing packages. A courier service was developed to provide a faster and more secure alternative to the standard mail service that had been the only delivery service for so long.
 
-<br/>
-
 ## 1.2 Intended Audience
 * Developers
 * Project Testers
 * Marketing Department
-
-<br/>
 
 ## 1.3 Intended Use
 **Developers:** Developers can use this SRS to quickly understand what the project is about, which part they should focus on, which amount to improve, and find any scope to add new features or functions for any upgrade. 
@@ -19,8 +15,6 @@ Create an "Online Courier Service" Web Application that can safely deliver the p
 **Project Testers:** Testers can use this SRS to test the software as per requirements. This will make the testing more organized as SR's testers can quickly understand the features of this project and how these features will help the clients or users.
 
 **Marketing Department:** The marketing department can use this SRS to get an idea about what they will promote, the features of this project, and how these features will help the clients or users.
-
-<br/>
 
 ## 1.4 Product Scope
 This will promote and web-based application is for people who have symptoms. This is a new application that we will build from scratch, which will contain some features and will ease up the Benefits of this web application:
@@ -38,14 +32,10 @@ This will promote and web-based application is for people who have symptoms. Thi
 1. Give online delivery service to people.
 2. Save users time as they get products while staying home.
 
-<br/>
-
 **Goals:**
 1. Our goal is to deliver users the authentic product safely and soundly with less time.
 2. We are providing an online service so that users can take instant delivery service to people.
 3. It will mainly save users valuable time as they will get products online. 
-
-<br/>
 
 ## 1.5 Risk Definition
 1. For unstable network connections, a conversation between the user and the author can be disrupted.
@@ -59,8 +49,6 @@ This will promote and web-based application is for people who have symptoms. Thi
 # Chapter 2: Overall Description
 In this project, we will build a web-based application that will provide a beneficial e-commerce service. This Courier Management System Project has functionalities that allow someone to send a parcel or consignment from one location to another. They can be booked and paid for online. Senders have the option to have their parcels collected by a courier or drop their parcel off at a nearby location to be picked up later by the courier.
 
-<br/>
-
 ## 2.1 User Classes and Characteristics
 **System Owner:** The Courier Service Management System.
 
@@ -68,12 +56,8 @@ In this project, we will build a web-based application that will provide a benef
 
 **Public:** Can view the cost calculator, can create an account.
 
-<br/>
-
 ## 2.2 User Needs
 In this pandemic situation, most people are in lockdown. So it is hard to move. This web application will help sellers and buyers equal opportunity to sell or buy their product through this courier service. Alternatively, a sender can efficiently deliver his product to another one from home through this courier service. Users will benefit from this because it will be like a work from the home feature.
-
-<br/>
 
 ## 2.3 Operating Environment
 The operating environment for the Courier Service Management System is as listed below:
@@ -81,14 +65,10 @@ The operating environment for the Courier Service Management System is as listed
 * **Database:** MySQL
 * **Platform:** Python, Django Framework.
 
-<br/>
-
 ## 2.4 Constraints
 * We have to develop the application in the Python language.
 * The developed system must work in the client's operating environment, which is windows. 
 * We have to finish the project within two months.
-
-<br/>
 
 ## 2.5 Assumptions
 * Users can read and write English.
@@ -166,8 +146,6 @@ The operating environment for the Courier Service Management System is as listed
    * Standard customers will book a parcel providing receiver information
    * The system will verify all information and parcel category
    * If the information is verified, the system will send a confirmation mail to the customer and the receiver providing the order ID and all the parcel details.
-
-<br/>
 
 ## 3.2 Non Functional Requirements
 **Performance Requirements:**
