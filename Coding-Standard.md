@@ -51,7 +51,7 @@ Example:
 * class Customer
 
 ### Exception Names:
-Because all the exceptions should be classes, the class naming convention applies here. However, you should use the suffix “Error” while writing exception names if the exception actually is an error.
+Because all the exceptions should be classes, the class naming convention applies here. However, one should use the suffix **“Error”** while writing exception names if the exception is an error.
 
 Example:
 * AssertionError
