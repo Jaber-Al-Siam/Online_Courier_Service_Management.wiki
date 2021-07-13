@@ -1,4 +1,4 @@
-[https://drive.google.com/file/d/1l5buTklrEilGJwidgytSl3F6RC-IRIsS/view?usp=sharing](Python Coding Standard)
+[Python Coding Standards](https://drive.google.com/file/d/1l5buTklrEilGJwidgytSl3F6RC-IRIsS/view?usp=sharing)
 
 ## Naming Conventions
 
