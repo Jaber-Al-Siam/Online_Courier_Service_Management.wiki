@@ -1,4 +1,6 @@
-![NSU Head](https://i.ibb.co/vcTg45r/head.jpg)
+<p align="center">
+ <img src="https://i.ibb.co/vcTg45r/head.jpg" alt="head" border="0"/>
+</p>
 
 [Software Requirements Specification for Online Courier Service Management](https://drive.google.com/file/d/12exOFsJAr88X5xy8T2OFWB0qVLY0bJQI/view?usp=sharing)
 
