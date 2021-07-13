@@ -32,6 +32,8 @@ This will promote and web-based application is for people who have symptoms. Thi
 1. Give online delivery service to people.
 2. Save users time as they get products while staying home.
 
+<br/>
+
 **Goals:**
 1. Our goal is to deliver users the authentic product safely and soundly with less time.
 2. We are providing an online service so that users can take instant delivery service to people.
@@ -146,6 +148,8 @@ The operating environment for the Courier Service Management System is as listed
    * Standard customers will book a parcel providing receiver information
    * The system will verify all information and parcel category
    * If the information is verified, the system will send a confirmation mail to the customer and the receiver providing the order ID and all the parcel details.
+
+<br/>
 
 ## 3.2 Non Functional Requirements
 **Performance Requirements:**
