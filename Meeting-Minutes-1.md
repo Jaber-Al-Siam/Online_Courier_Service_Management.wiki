@@ -1,6 +1,6 @@
-**Date: 07-July-2021**
+**Date:** 07-July-2021
 
-**Location: Google Meet**
+**Location:** Google Meet
 
 **Attendees:** Jaber Al Siam (JS), Asif Iqbal Ahmed (MA), Musa Ar Salan (MS), Tasfia Tabassum (TT)
 
