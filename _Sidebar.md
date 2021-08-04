@@ -5,3 +5,4 @@
 * [Documentation Tools](https://github.com/Jaber-Al-Siam/Online-Courier-Service-Management/wiki/Documentation-Tool)
 * [Meeting Agenda 1](https://github.com/Jaber-Al-Siam/Online-Courier-Service-Management/wiki/Meeting-Agenda-1)
 * [Meeting Minutes 1](https://github.com/Jaber-Al-Siam/Online-Courier-Service-Management/wiki/Meeting-Minutes-1)
+* [Database Schema](https://github.com/Jaber-Al-Siam/Online_Courier_Service_Management/wiki/Database-Schema)
