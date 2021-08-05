@@ -1,1 +1,1 @@
-[Database Schema](files/database-schema.pdf "Database Schema PDF")
+[Database Schema](files/database-schema.pdf)
