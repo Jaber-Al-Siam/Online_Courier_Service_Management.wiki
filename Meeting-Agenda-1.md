@@ -9,7 +9,7 @@
 
 # Decision Needed
 * What will we make as our project.
-* In which programming language will we will work.
+* In which programming language will we work.
 * Which framework will we use.
 
 # General Items

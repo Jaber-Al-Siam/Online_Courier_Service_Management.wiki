@@ -9,11 +9,8 @@
 
 Decisions Needed 
 ================ 
-
-* Python Programming Language is selected for our online courier service 
-management project.
-
-* Django is selected as a FrameWork
+*	For our online courier service management project We need to complete the use case diagram along with the details of each use case (i.e. extended use case),
+*	User Interface (UI) and Database schema
 
 General Items 
 ============= 
