@@ -2,8 +2,7 @@
 
 **Location:** Google Meet
 
-**Attendees:** Jaber Al Siam (JS), Asif Iqbal Ahmed (MA), Musa Ar Salan (MS), Tasfia Tabassum (TT)
-
+**Attendees:** Jaber Al Siam (JS), Asif Iqbal Ahmed (MA), Tasfia Tabassum (TT), Musa Ar Salan (MS),
 **Start Time:** 09.00 PM
 
 **End Time:** 10.00 PM
