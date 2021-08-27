@@ -24,7 +24,11 @@
 
 | Action                         | Allocated members | Deadline     |
 |:------------------------------:|:-----------------:|:------------:|
-| Complete Customer, Administrator registration features  | MS  | 04-August-2021 |
-| Complete Order Track features | MA            | 04-August-2021 |
-| Database Schema | JS            | 04-August-2021 |
-| Extended Use Case Diagram | TT            | 04-August-2021 |
+| Complete Customer, Administrator registration features  | JS  | 30-August-2021 |
+| Complete Book parcel features | JS            | 30-August-2021 |
+| Complete User (Password Recovery) features | MA            | 30-August-2021 |
+| Complete Order Track features | MA            | 30-August-2021 |
+| Complete Cost Calculator features | TT           | 30-August-2021 |
+| Complete Confirmation mail features | TT            | 30-August-2021 |
+| Complete Job Circular features | MS            | 30-August-2021 |
+| Complete Report Issue features | MS            | 30-August-2021 |
