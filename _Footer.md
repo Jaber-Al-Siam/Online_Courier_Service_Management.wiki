@@ -1,1 +1,0 @@
-[https://nsucse3273sum-yju8070.slack.com/files/U026PL54M34/F02CHP9D8CC/meeting_minutes-3.docx](https://nsucse3273sum-yju8070.slack.com/files/U026PL54M34/F02CHP9D8CC/meeting_minutes-3.docx)
