@@ -18,7 +18,7 @@ Install either python3-sphinx using apt-get:
 apt-get install python3-sphinx
 ```
 
-If it not already present, this will install Python for you.
+If it is not already present, this will install Python for you.
 
 ### RHEL, CentOS
 
@@ -27,7 +27,7 @@ Install python-sphinx using yum:
 ```Python
 yum install python-sphinx
 ```
-If it not already present, this will install Python for you.
+If it is not already present, this will install Python for you.
 
 ### Other distributions
 
