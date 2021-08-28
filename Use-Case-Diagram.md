@@ -1,1 +1,0 @@
-[[images/use-case-diagram.jpg]]
