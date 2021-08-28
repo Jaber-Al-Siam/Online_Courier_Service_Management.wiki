@@ -31,7 +31,7 @@ Create an "Online Courier Service" Web Application that can safely deliver the p
 
 ## 1.4 Product Scope
 
-This will promote and web-based application is for people who have symptoms. This is a new application that we will build from scratch, which will contain some features and will ease up the Benefits of this web application:
+This will promote and web-based application is for people who have needed. This is a new application that we will build from scratch, which will contain some features and will ease up the Benefits of this web application:
 1. Users can order products at home. 
 2. Users can get emergency service during rush time.
 3. Users can order online. 
